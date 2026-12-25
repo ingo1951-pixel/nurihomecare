@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ingo1951-pixel.github.io/nurihomecare/sitemap.xml
+Sitemap: https://ingo1951-pixel.github.io/sitemap.xml
